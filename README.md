@@ -19,7 +19,7 @@ Port 8000 is open - HTTP/1.0 200 OK | Server: SimpleHTTP Python/3.15.2 | Date: M
 Port 8000 is open - HTTP/1.0 200 OK | Server: SimpleHTTP Python/3.15.2
 
 ## What I learned
-Ports listen to your machine and those that communicate with plain text and reveal its software and version through what is called a "banner". This piece of info is important for pen-testers to identify vulnerabilities. The port scanner handles finding open ports and identifying it.
+Ports listen to your machine and those that communicate in plain text reveal its software and version through what is called a "banner". This piece of info is important for pen-testers to identify vulnerabilities. The port scanner handles finding open ports and identifying it.
 
 ## Legal and ethical use
 Only scan systems you own or have written permission to test.
